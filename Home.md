@@ -5,7 +5,9 @@ Welcome to the Derivative-Pricing wiki!
 
 ## Binomial Trees
 
-## Black-Scholes-Merton model and Greeks
+## Black-Scholes-Merton model
+
+## Greeks
 
 # References
 
